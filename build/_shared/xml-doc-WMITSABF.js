@@ -1,1 +1,1 @@
-import{a}from"/cookbook-template/build/_shared/chunk-QVLV36RL.js";import"/cookbook-template/build/_shared/chunk-2NH4LW52.js";export default a();
+import{a}from"/proto-cookbook/build/_shared/chunk-QVLV36RL.js";import"/proto-cookbook/build/_shared/chunk-2NH4LW52.js";export default a();
